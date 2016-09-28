@@ -14,7 +14,8 @@ I strongly recommend purchasing and learning to use a [good clipboard manager](h
 	1.  Update the proposal status in the text
 3.  Update the proposal XML ( [Link](https://github.com/smartdevicelink/sdl_evolution/blob/master/proposals.xml) )
 4.  Send out emails to the [genivi mailing list](mailto:genivi-smartdevicelink@mailman1.genivi.org) (genivi-smartdevicelink@mailman1.genivi.org) regarding the conclusion
-        * [[Example Mailing List Review Conclusions Text|Example-Mailing-List-Review-Conclusions-Text]]
+        
+* [[Example Mailing List Review Conclusions Text|Example-Mailing-List-Review-Conclusions-Text]]
 
 ## Update This Week's Proposals
 
