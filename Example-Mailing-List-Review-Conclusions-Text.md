@@ -1,5 +1,7 @@
 #### Subject Line
+```
 [Accepted] Review of SDL [####] - [PROPOSAL NAME]
+```
 
 #### Body Copy
 ```
