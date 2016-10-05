@@ -4,8 +4,8 @@
 ```
 
 #### Body Copy
-```
-The review of SDL [####] - [PROPOSAL NAME] has completed. [DESCRIBE GENERAL FEEDBACK (was it contentious, was it generally positive, was there no feedback?)], this was the rationale:
+
+The review of SDL [####] - [PROPOSAL NAME] has completed. This was the rationale:
 
 > [PASTE IN REVIEW RATIONALE]
 
@@ -21,4 +21,3 @@ Thank you,
 
 [YOUR JOB TITLE] - Livio
 [YOUR EMAIL]
-```
