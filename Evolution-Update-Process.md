@@ -27,7 +27,7 @@ I strongly recommend purchasing and learning to use a [good clipboard manager](h
 	5.  Select the proposal file (they should start with "nnnn")
 	6.  Select the "edit" button
 	7.  Rename the file to replace "nnnn" with the next number in the SDL proposal number sequence (e.g. 0014)
-	8.  In the proposal text, replace "* Proposal: [SDL-NNNN](NNNN-filename.md)" with, e.g. "* Proposal: [SDL-0014](0014-adding-audio-file-playback-to-ttschunk.md)"
+	8.  In the proposal text, replace "* Proposal: `[SDL-NNNN](NNNN-filename.md)`" with, e.g. "* Proposal: `[SDL-0014](0014-adding-audio-file-playback-to-ttschunk.md)`"
 	9.  In the proposal text, replace "* Status: **Awaiting review** " with "Status: **In Review** " (that's double stars to add the bold)
 	10.  Click the "Commit changes" button at the bottom
 2.  Add issues for reviews
