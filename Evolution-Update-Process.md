@@ -5,7 +5,7 @@ I strongly recommend purchasing and learning to use a [good clipboard manager](h
 ## Update Last Week's Proposals
 
 1.  Update Issues ( [Example](https://github.com/smartdevicelink/sdl_evolution/issues/33) )
-	1.  Update labels from "In Review" to "Accepted", "Rejected", "Deferred", or "Accepted with Revisions"
+	1.  Update labels from "In Review" to "Accepted", "Rejected", "Deferred", "Returned for Revisions" or "Accepted with Revisions"
 	2.  Update the issue title from [In Review] to whatever it has become
 	3.  Write a quick summary of the decision as a comment to the issue
 	4.  Close the issue
