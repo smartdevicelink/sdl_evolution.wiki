@@ -8,14 +8,12 @@ I strongly recommend purchasing and learning to use a [good clipboard manager](h
 	1.  Update labels from "In Review" to "Accepted", "Rejected", "Deferred", "Returned for Revisions" or "Accepted with Revisions"
 	2.  Update the issue title from [In Review] to whatever it has become
 	3.  Write a quick summary of the decision as a comment to the issue
-	4.  Close the issue
+	4.  Close the issue (unless "Deferred" or "Returned for Revisions")
 	5.  Lock conversation on the issue
 2.  Update the proposal file ( [Example](https://github.com/smartdevicelink/sdl_evolution/blob/master/proposals/0011-ios-library-conform-to-nscopying.md) )
 	1.  Update the proposal status in the text
 3.  Update the proposal XML ( [Link](https://github.com/smartdevicelink/sdl_evolution/blob/master/proposals.xml) )
-4.  Send out emails to the [genivi mailing list](mailto:genivi-smartdevicelink@lists.genivi.org) (genivi-smartdevicelink@lists.genivi.org) regarding the conclusion
-        
-* [[Example Mailing List Review Conclusions Text|Example-Mailing-List-Review-Conclusions-Text]]
+
 
 ## Update This Week's Proposals
 
@@ -37,6 +35,3 @@ I strongly recommend purchasing and learning to use a [good clipboard manager](h
 	4.  Follow the template text (but remove the bold text at the top). If you don't know what the issue number will be, submit the issue, then edit it with the current issue number.
 3.  Update proposal XML ( [Link](https://github.com/smartdevicelink/sdl_evolution/blob/master/proposals.xml) )
 	1.  Double check the [SDL Evolution Progress Webpage](https://smartdevicelink.github.io/sdl_evolution/) for any errors
-4.  Send out emails to the [genivi mailing list](mailto:genivi-smartdevicelink@lists.genivi.org) (genivi-smartdevicelink@lists.genivi.org) regarding the conclusion
-	1.  Subject line: "Evolution Review - SDL [NNNN] - [PROPOSAL TITLE]"
-	2.  Text should be the exact same as the issue text. You will have to click the edit button on the issue and copy the text within the text box to have everything properly copied.
